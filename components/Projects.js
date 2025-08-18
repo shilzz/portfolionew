@@ -150,6 +150,21 @@ export default function Projects() {
             <LinkButton href="#" target="_blank" rel="noreferrer">🔗 View Dashboard</LinkButton>
           </LinkRow>
         </ProjectCard>
+
+        <ProjectCard>
+          <ProjectTitle>Instagram Content for Mock Organization (OOA Ops)</ProjectTitle>
+          <ProjectDesc>
+            Created an Instagram presence for a mock company specializing in automation and AI services. Developed post ideas, captions, and visual direction to communicate offerings and educate audiences—demonstrating content strategy and creation skills.
+          </ProjectDesc>
+          <FeatureList>
+            <Feature>Focus: automation, AI services, and practical business use-cases.</Feature>
+            <Feature>Consistent visual identity and informative, engaging captions.</Feature>
+          </FeatureList>
+          <Tech>Skills: Content strategy, copywriting, design direction, social media planning</Tech>
+          <LinkRow>
+            <LinkButton href="https://instagram.com/ooa.ops/" target="_blank" rel="noreferrer">📸 Instagram Profile</LinkButton>
+          </LinkRow>
+        </ProjectCard>
       </ProjectGrid>
     </ProjectsSection>
   );
