@@ -147,7 +147,7 @@ export default function Projects() {
           </FeatureList>
           <Tech>Tech: Google Looker Studio, Google Sheets</Tech>
           <LinkRow>
-            <LinkButton href="#" target="_blank" rel="noreferrer">🔗 View Dashboard</LinkButton>
+            <LinkButton href="https://lookerstudio.google.com/reporting/c71aead5-7d56-4860-a5f6-2998e7064b62" target="_blank" rel="noreferrer">🔗 View Dashboard</LinkButton>
           </LinkRow>
         </ProjectCard>
 
