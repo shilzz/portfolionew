@@ -89,6 +89,9 @@ export default function Projects() {
             Developed and hosted this personal portfolio using AI assistance. Built with HTML, CSS, JavaScript, and Node.js; connected to MongoDB/SQLite; integrated Nodemailer for automated responses.
           </ProjectDesc>
           <Tech>🔹 Tech Used: HTML, CSS, JavaScript, Node.js, MongoDB, SQLite, Nodemailer, Render, Netlify</Tech>
+          <LinkRow>
+            <LinkButton href="https://github.com/shilzz/portfolionew" target="_blank" rel="noreferrer">🐙 GitHub Repo</LinkButton>
+          </LinkRow>
         </ProjectCard>
 
         <ProjectCard>
@@ -128,6 +131,7 @@ export default function Projects() {
           <Tech>Impact: Professional web presence, search visibility, lead-gen ready.</Tech>
           <LinkRow>
             <LinkButton href="https://ooaops.netlify.app" target="_blank" rel="noreferrer">🔗 Live Demo</LinkButton>
+            <LinkButton href="https://github.com/shilzz/OOA" target="_blank" rel="noreferrer">🐙 GitHub Repo</LinkButton>
           </LinkRow>
         </ProjectCard>
 
