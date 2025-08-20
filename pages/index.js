@@ -10,6 +10,14 @@ export default function Home() {
   return (
     <>
       <Head>
+        {/* Google tag (gtag.js) */}
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-W82HMF46KN"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-W82HMF46KN');
+        </script>
         <title>TechWanderer | AI enthusiast · Portfolio</title>
         <meta name="description" content="Modern portfolio site built with Next.js and React"/>
       </Head>
